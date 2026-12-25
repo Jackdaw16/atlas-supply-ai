@@ -34,3 +34,6 @@ Thumbs.db
 .atl/
 
 apps/api/AtlasSupply.Api/appsettings.Development.json
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+.claude/
